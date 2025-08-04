@@ -1,0 +1,52 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: blue;
+}
+header{
+    background-color: aqua;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.navbar{
+display: flex;
+justify-content: space-between;
+align-items: center;
+
+
+}
+.navbar a {
+    text-decoration: none;
+}
+.mmm{
+    list-style: none;
+    gap: 40px;
+    display: flex;
+}
+.liga{
+    display: inline-block;
+}
+.malumot2{
+    padding-top:150px;
+}
+
+.malumot3{
+    padding-top: 150px;
+}
+
+
+.hero{
+    display: flex;
+}
+.btn{
+    background-color: yellow;
+    border-radius: 15%;
+    size: 200px;
+    margin: 50px;
+}
